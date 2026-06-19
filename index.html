@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delice Pets — Patili dostlarınız için en iyisi, en güvenlisi</title>
+  <meta name="description" content="Delice Pets, evcil hayvanların sağlıklı ve mutlu yaşamı için seçkin mama, bakım ve aksesuar ürünlerini bir araya getirir. Kaliteyi ve güveni tek adreste keşfedin." />
+  <meta name="theme-color" content="#1E3D34" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Delice Pets" />
+  <meta property="og:description" content="Kedi ve köpekleriniz için premium mama, oyuncak ve bakım ürünleri." />
+  <meta property="og:url" content="https://delicepets.com.tr/" />
+
+  <!-- Favicon (inline paw) -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23E79A2B'/%3E%3Cg fill='%231E3D34'%3E%3Cpath d='M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z'/%3E%3Cellipse cx='13.5' cy='21' rx='3.4' ry='4.4'/%3E%3Cellipse cx='24' cy='16.5' rx='3.7' ry='4.8'/%3E%3Cellipse cx='34.5' cy='21' rx='3.4' ry='4.4'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ============ Announcement marquee ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marquee">
+      <!-- duplicated by JS for seamless loop -->
+      <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>1500 TL ve üzeri alışverişlerde ücretsiz kargo</span><span class="marquee__sep">•</span>
+      <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4" stroke-linecap="round"/></svg>Güvenli ödeme ve hassas paketleme</span><span class="marquee__sep">•</span>
+      <span class="marquee__item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 6.6L21 9l-5 4.2L17.5 21 12 16.8 6.5 21 8 13.2 3 9l6.6-.4z" stroke-linejoin="round"/></svg>Kedi ve köpek ürünlerinde seçili fırsatlar</span><span class="marquee__sep">•</span>
+    </div>
+  </div>
+
+  <!-- ============ Header ============ -->
+  <header class="header" id="header">
+    <div class="wrap header__bar">
+      <a class="brand" href="#" aria-label="Delice Pets ana sayfa">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>
+        </span>
+        Delice<b>Pets</b>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Ana menü">
+        <button class="drawer-close" id="drawerClose" aria-label="Menüyü kapat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18" stroke-linecap="round"/></svg>
+        </button>
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="https://delicepets.com.tr/collections/kedi">Kedi
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="nav__menu">
+              <a href="https://delicepets.com.tr/collections/kuru-kedi-mamasi"><span class="pawdot">●</span>Kuru Kedi Maması</a>
+              <a href="https://delicepets.com.tr/collections/ya-kedi-mamasi"><span class="pawdot">●</span>Yaş Kedi Maması</a>
+              <a href="https://delicepets.com.tr/collections/odul-mamasi"><span class="pawdot">●</span>Kedi Ödül Maması</a>
+              <a href="https://delicepets.com.tr/collections/kedi-kumu"><span class="pawdot">●</span>Kedi Kumu</a>
+              <a href="https://delicepets.com.tr/collections/kedi-tuvaleti"><span class="pawdot">●</span>Kedi Tuvaleti</a>
+              <a href="https://delicepets.com.tr/collections/kedi-bakim-urunleri"><span class="pawdot">●</span>Kedi Bakım Ürünleri</a>
+            </div>
+          </li>
+          <li class="nav__item"><a class="nav__link" href="https://delicepets.com.tr/collections/kopek">Köpek
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            <div class="nav__menu">
+              <a href="https://delicepets.com.tr/collections/kopek-mamalari"><span class="pawdot">●</span>Kuru Köpek Maması</a>
+              <a href="https://delicepets.com.tr/collections/yas-kopek-mamasi"><span class="pawdot">●</span>Yaş Köpek Maması</a>
+              <a href="https://delicepets.com.tr/collections/kopek-odul-mamasi"><span class="pawdot">●</span>Köpek Ödül Maması</a>
+              <a href="https://delicepets.com.tr/collections/kopek-tasmalari-gezdirmeler"><span class="pawdot">●</span>Köpek Tasmaları</a>
+              <a href="https://delicepets.com.tr/collections/kopek-oyuncaklari"><span class="pawdot">●</span>Köpek Oyuncakları</a>
+              <a href="https://delicepets.com.tr/collections/kopek-bakim-urunleri"><span class="pawdot">●</span>Köpek Bakım Ürünleri</a>
+            </div>
+          </li>
+          <li class="nav__item"><a class="nav__link" href="#kategoriler">Kategoriler</a></li>
+          <li class="nav__item"><a class="nav__link" href="https://delicepets.com.tr/pages/contact?view=brands">Markalar</a></li>
+          <li class="nav__item"><a class="nav__link" href="https://delicepets.com.tr/blogs/haberler">Blog</a></li>
+          <li class="nav__item"><a class="nav__link" href="https://delicepets.com.tr/pages/contact?view=contact">İletişim</a></li>
+        </ul>
+      </nav>
+      <div class="nav-backdrop" id="navBackdrop"></div>
+
+      <div class="actions">
+        <button class="icon-btn icon-btn--search" aria-label="Ara">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5" stroke-linecap="round"/></svg>
+        </button>
+        <a class="icon-btn" href="https://delicepets.com.tr/customer_authentication/redirect?locale=tr&region_country=TR" aria-label="Giriş yap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" stroke-linecap="round"/></svg>
+        </a>
+        <button class="icon-btn" id="cartBtn" aria-label="Sepet">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-12z" stroke-linejoin="round"/><path d="M6 6L5 3H2" stroke-linecap="round"/><circle cx="9" cy="20" r="1.4" fill="currentColor" stroke="none"/><circle cx="18" cy="20" r="1.4" fill="currentColor" stroke="none"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow"><svg class="pawdot" viewBox="0 0 48 48" aria-hidden="true"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>Delice Pets · Premium Pet Shop</span>
+          <h1 class="display">Patili dostlarınız için <em>en iyisi</em>, en güvenlisi.</h1>
+          <p class="lead">Kedi ve köpekleriniz için özenle seçilmiş premium mama, oyuncak ve bakım ürünleri. Kaliteli markalar, güvenli ödeme ve hassas paketleme — hepsi tek adreste.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="https://delicepets.com.tr/collections">Alışverişe Başla
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="https://delicepets.com.tr/collections/mamalar">Mamaları İncele</a>
+          </div>
+          <div class="hero__trust">
+            <span class="trust-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z" stroke-linejoin="round"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>1500₺ üzeri ücretsiz kargo</span>
+            <span class="trust-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 3v6c0 4.5-3 7.5-8 9-5-1.5-8-4.5-8-9V6z" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>Güvenli ödeme</span>
+            <span class="trust-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1018 0 9 9 0 00-18 0z"/><path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/></svg>Hızlı teslimat</span>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="false">
+          <div class="hero__blob"></div>
+          <img class="hero__photo"
+               src="https://delicepets.com.tr/cdn/shop/files/06895ed5-7da4-4817-9d73-1548f61a4e06.png?v=1781806106&width=900"
+               alt="Mutlu bir köpek — Delice Pets" loading="eager" />
+          <svg class="hero__paw paw" viewBox="0 0 48 48"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>
+          <div class="hero__badge hero__badge--ship">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z" stroke-linejoin="round"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>
+            <div><strong>Ücretsiz Kargo</strong><span>1500₺ ve üzeri</span></div>
+          </div>
+          <div class="hero__badge hero__badge--rate">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg>
+            <div><strong>4.9 / 5</strong><span>Mutlu müşteriler</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Brand strip ============ -->
+    <section class="brands">
+      <div class="wrap brands__inner">
+        <p class="brands__label">Güven veren iş ortaklarımız</p>
+        <div class="brands__row">
+          <span>Royal Canin</span>
+          <span>Pro Plan</span>
+          <span>Reflex</span>
+          <span>Brit</span>
+          <span>Şenyayla</span>
+          <span>Delice Pets</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Categories ============ -->
+    <section class="section" id="kategoriler">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow"><svg class="pawdot" viewBox="0 0 48 48" aria-hidden="true"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>Kategoriler</span>
+          <h2 class="display">Aradığınız her şey, türüne göre.</h2>
+          <p class="lead">Mamadan oyuncağa, tuvaletten yatağa — patili dostunuzun ihtiyaçlarını kategorilere ayırdık.</p>
+        </div>
+
+        <div class="cat-grid">
+          <a class="cat-card reveal" href="https://delicepets.com.tr/collections/kedi">
+            <img src="https://delicepets.com.tr/cdn/shop/files/96b4a728-9a77-4167-bc46-42c291a5d5a3.png?v=1781805723&width=720" alt="Kedi ürünleri" loading="lazy" />
+            <span class="cat-card__veil"></span>
+            <span class="cat-card__text"><span><small>Kedi</small><h3>Kedi Ürünleri</h3></span>
+              <span class="cat-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+          </a>
+          <a class="cat-card reveal" href="https://delicepets.com.tr/collections/kopek">
+            <img src="https://delicepets.com.tr/cdn/shop/files/06895ed5-7da4-4817-9d73-1548f61a4e06.png?v=1781806106&width=720" alt="Köpek ürünleri" loading="lazy" />
+            <span class="cat-card__veil"></span>
+            <span class="cat-card__text"><span><small>Köpek</small><h3>Köpek Ürünleri</h3></span>
+              <span class="cat-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+          </a>
+          <a class="cat-card reveal" href="https://delicepets.com.tr/collections/mama-ve-beslenme">
+            <img src="https://delicepets.com.tr/cdn/shop/files/e02668d1-aff5-4e93-8af0-55e2121c9ba3.png?v=1781806327&width=720" alt="Mama ve beslenme" loading="lazy" />
+            <span class="cat-card__veil"></span>
+            <span class="cat-card__text"><span><small>Beslenme</small><h3>Mama &amp; Beslenme</h3></span>
+              <span class="cat-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+          </a>
+          <a class="cat-card reveal" href="https://delicepets.com.tr/collections/oyuncaklar">
+            <img src="https://delicepets.com.tr/cdn/shop/collections/8b139bc1-82b7-43ba-81e9-3f3cd6228dad.png?v=1781806708&width=720" alt="Oyuncaklar" loading="lazy" />
+            <span class="cat-card__veil"></span>
+            <span class="cat-card__text"><span><small>Eğlence</small><h3>Oyuncaklar</h3></span>
+              <span class="cat-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+          </a>
+          <a class="cat-card reveal" href="https://delicepets.com.tr/collections/yatak-ve-konfor">
+            <img src="https://delicepets.com.tr/cdn/shop/files/43f36911-1a54-47dc-90c4-33fabd2a4431.png?v=1781806983&width=720" alt="Yatak ve konfor" loading="lazy" />
+            <span class="cat-card__veil"></span>
+            <span class="cat-card__text"><span><small>Konfor</small><h3>Yatak &amp; Konfor</h3></span>
+              <span class="cat-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+          </a>
+          <a class="cat-card reveal" href="https://delicepets.com.tr/collections/tuvalet-ve-bakim">
+            <img src="https://delicepets.com.tr/cdn/shop/files/38aa8ebc-f64f-49a3-a214-c7e8ef075404.png?v=1781807223&width=720" alt="Tuvalet ve bakım" loading="lazy" />
+            <span class="cat-card__veil"></span>
+            <span class="cat-card__text"><span><small>Hijyen</small><h3>Tuvalet &amp; Bakım</h3></span>
+              <span class="cat-card__go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Best sellers ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="prod-head reveal">
+          <div class="section-head" style="margin-bottom:0">
+            <span class="eyebrow"><svg class="pawdot" viewBox="0 0 48 48" aria-hidden="true"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>Çok Satanlar</span>
+            <h2 class="display">Patilerin favorileri.</h2>
+          </div>
+          <a class="btn btn--ghost" href="https://delicepets.com.tr/collections/cok-satanlar">Tümünü keşfet</a>
+        </div>
+
+        <div class="prod-grid">
+          <!-- Product 1 -->
+          <article class="product reveal">
+            <a class="product__media" href="https://delicepets.com.tr/products/senyayla-5088-kapali-kedi-tuvaleti" aria-label="Şenyayla 5088 Kapalı Kedi Tuvaleti">
+              <img src="https://delicepets.com.tr/cdn/shop/files/5088-ku-c-u-k-kapakli-kedi-tuvaleti-mor.jpg?v=1780936750&width=600" alt="Şenyayla 5088 Kapalı Kedi Tuvaleti" loading="lazy" />
+              <span class="product__tag">Çok satan</span>
+              <button class="product__fav" aria-label="İstek listesine ekle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9C1 9 2.5 5.5 6 5.5c2 0 3.2 1.2 4 2.3.8-1.1 2-2.3 4-2.3 3.5 0 5 3.5 3.5 6.5C19 16.5 12 21 12 21z" stroke-linejoin="round"/></svg></button>
+            </a>
+            <div class="product__body">
+              <span class="product__vendor">Şenyayla Plastik</span>
+              <h3 class="product__name"><a href="https://delicepets.com.tr/products/senyayla-5088-kapali-kedi-tuvaleti">Şenyayla 5088 Kapalı Kedi Tuvaleti</a></h3>
+              <div class="product__foot">
+                <span class="product__price">₺699</span>
+                <button class="product__add" data-add aria-label="Sepete ekle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product reveal">
+            <a class="product__media" href="https://delicepets.com.tr/products/delice-pets-makarali-kopek-gezdirme-tasmasi-yesil-gri-5mt" aria-label="Makaralı Köpek Gezdirme Tasması">
+              <img src="https://delicepets.com.tr/cdn/shop/files/format_webp_6.webp?v=1781533071&width=600" alt="Delice Pets Makaralı Köpek Gezdirme Tasması Yeşil Gri 5mt" loading="lazy" />
+              <button class="product__fav" aria-label="İstek listesine ekle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9C1 9 2.5 5.5 6 5.5c2 0 3.2 1.2 4 2.3.8-1.1 2-2.3 4-2.3 3.5 0 5 3.5 3.5 6.5C19 16.5 12 21 12 21z" stroke-linejoin="round"/></svg></button>
+            </a>
+            <div class="product__body">
+              <span class="product__vendor">Delice Pets</span>
+              <h3 class="product__name"><a href="https://delicepets.com.tr/products/delice-pets-makarali-kopek-gezdirme-tasmasi-yesil-gri-5mt">Makaralı Köpek Gezdirme Tasması — Yeşil Gri 5mt</a></h3>
+              <div class="product__foot">
+                <span class="product__price">₺599</span>
+                <button class="product__add" data-add aria-label="Sepete ekle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product reveal">
+            <a class="product__media" href="https://delicepets.com.tr/products/delice-aldim-tuy-toplama-rulo-ve-tarak-2-li-set" aria-label="Tüy Toplama Rulo ve Tarak Seti">
+              <img src="https://delicepets.com.tr/cdn/shop/files/format_webp_3.webp?v=1781532343&width=600" alt="Delice Aldım Tüy Toplama Rulo ve Tarak (2'li Set)" loading="lazy" />
+              <button class="product__fav" aria-label="İstek listesine ekle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9C1 9 2.5 5.5 6 5.5c2 0 3.2 1.2 4 2.3.8-1.1 2-2.3 4-2.3 3.5 0 5 3.5 3.5 6.5C19 16.5 12 21 12 21z" stroke-linejoin="round"/></svg></button>
+            </a>
+            <div class="product__body">
+              <span class="product__vendor">Delice Pets</span>
+              <h3 class="product__name"><a href="https://delicepets.com.tr/products/delice-aldim-tuy-toplama-rulo-ve-tarak-2-li-set">Tüy Toplama Rulo ve Tarak (2'li Set)</a></h3>
+              <div class="product__foot">
+                <span class="product__price">₺399</span>
+                <button class="product__add" data-add aria-label="Sepete ekle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product reveal">
+            <a class="product__media" href="https://delicepets.com.tr/products/delice-pets-360-donebilen-yapiskanli-kediler-icin-yer-oltasi" aria-label="360° Dönebilen Yapışkanlı Kedi Oltası">
+              <img src="https://delicepets.com.tr/cdn/shop/files/format_webp_1.webp?v=1781531336&width=600" alt="Delice Pets 360° Dönebilen Yapışkanlı Kediler İçin Yer Oltası" loading="lazy" />
+              <span class="product__tag">Yeni</span>
+              <button class="product__fav" aria-label="İstek listesine ekle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.5-9.5-9C1 9 2.5 5.5 6 5.5c2 0 3.2 1.2 4 2.3.8-1.1 2-2.3 4-2.3 3.5 0 5 3.5 3.5 6.5C19 16.5 12 21 12 21z" stroke-linejoin="round"/></svg></button>
+            </a>
+            <div class="product__body">
+              <span class="product__vendor">Delice Pets</span>
+              <h3 class="product__name"><a href="https://delicepets.com.tr/products/delice-pets-360-donebilen-yapiskanli-kediler-icin-yer-oltasi">360° Dönebilen Yapışkanlı Kedi Yer Oltası</a></h3>
+              <div class="product__foot">
+                <span class="product__price">₺299</span>
+                <button class="product__add" data-add aria-label="Sepete ekle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="prod-foot reveal">
+          <a class="btn btn--dark" href="https://delicepets.com.tr/collections/all">Tüm ürün kataloğu
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Promo banner ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="promo reveal">
+          <svg class="promo__paw paw" viewBox="0 0 48 48"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>
+          <div>
+            <span class="eyebrow" style="color:var(--amber-200)"><svg class="pawdot" viewBox="0 0 48 48" aria-hidden="true"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>Delice Pets Avantajları</span>
+            <h2 class="display">1500₺ üzeri alışverişte kargo bizden.</h2>
+            <p>Türkiye'nin her yerine hızlı teslimat, özenli paketleme ve güvenli alışveriş ayrıcalığı. Patili dostunuzun ihtiyacı kapınızda.</p>
+            <a class="btn btn--primary promo__cta" href="https://delicepets.com.tr/collections">Hemen alışverişe başla</a>
+          </div>
+          <div class="promo__stat">
+            <span class="num">1500₺</span>
+            <span class="lbl">üzeri siparişlerde<br>ücretsiz kargo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Values ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow" style="justify-content:center"><svg class="pawdot" viewBox="0 0 48 48" aria-hidden="true"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>Neden Delice Pets?</span>
+          <h2 class="display">Mutlu patiler, mutlu yuvalar.</h2>
+        </div>
+        <div class="values-grid">
+          <div class="value reveal">
+            <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v5c0 5-3 8-7 9-4-1-7-4-7-9V6z" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Premium Kalite</h3>
+            <p>Royal Canin, Pro Plan, Reflex ve Brit gibi kalitesi kanıtlanmış markalar tek adreste.</p>
+          </div>
+          <div class="value reveal">
+            <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z" stroke-linejoin="round"/><circle cx="7" cy="18" r="1.7"/><circle cx="17" cy="18" r="1.7"/></svg></div>
+            <h3>Hızlı &amp; Ücretsiz Kargo</h3>
+            <p>1500₺ üzeri siparişlerde ücretsiz kargo, Türkiye geneline hızlı teslimat.</p>
+          </div>
+          <div class="value reveal">
+            <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 8l8-4 8 4-8 4z" stroke-linejoin="round"/><path d="M4 8v8l8 4 8-4V8M12 12v8" stroke-linejoin="round"/></svg></div>
+            <h3>Hassas Paketleme</h3>
+            <p>Her sipariş özenle paketlenir; ürünleriniz size güvenle ve sapasağlam ulaşır.</p>
+          </div>
+          <div class="value reveal">
+            <div class="value__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4" stroke-linecap="round"/></svg></div>
+            <h3>Güvenli Ödeme</h3>
+            <p>256-bit SSL korumalı altyapı ile ödemeleriniz baştan sona güvende.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Testimonials ============ -->
+    <section class="section t-section">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow" style="justify-content:center"><svg class="pawdot" viewBox="0 0 48 48" aria-hidden="true"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>Neler Dediler</span>
+          <h2 class="display">Müşterilerimiz mutlu, patileri keyifli.</h2>
+        </div>
+        <div class="t-grid">
+          <figure class="tcard reveal">
+            <span class="tcard__quote">”</span>
+            <div class="tcard__stars" aria-label="5 üzerinden 5">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg>
+            </div>
+            <p>Kedim için aldığım ürünlerin kalitesinden çok memnun kaldım. Siparişim özenle paketlenmişti ve çok kısa sürede elime ulaştı. Delice Pets artık ilk tercihim.</p>
+            <figcaption class="tcard__author"><span class="tcard__avatar">A</span><span><strong>Ayşe K.</strong><span>Doğrulanmış müşteri</span></span></figcaption>
+          </figure>
+          <figure class="tcard reveal">
+            <span class="tcard__quote">”</span>
+            <div class="tcard__stars" aria-label="5 üzerinden 5">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg>
+            </div>
+            <p>Köpeğim için mama ve oyuncak siparişi verdim. Ürünler tam beklediğim gibiydi, fiyat performans açısından da oldukça başarılı. Güvenle alışveriş yapılabilecek bir mağaza.</p>
+            <figcaption class="tcard__author"><span class="tcard__avatar">M</span><span><strong>Mehmet D.</strong><span>Doğrulanmış müşteri</span></span></figcaption>
+          </figure>
+          <figure class="tcard reveal">
+            <span class="tcard__quote">”</span>
+            <div class="tcard__stars" aria-label="5 üzerinden 5">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.6 7.2 7.4.3-5.8 4.6 2 7.1L12 17l-6.2 4.2 2-7.1L2 9.5l7.4-.3z"/></svg>
+            </div>
+            <p>Taşıma çantası ve mama kabı satın aldım. Hem ürün kalitesi hem de müşteri desteği gerçekten harika. Sipariş sürecinin her aşamasında bilgilendirildim.</p>
+            <figcaption class="tcard__author"><span class="tcard__avatar">E</span><span><strong>Elif Y.</strong><span>Doğrulanmış müşteri</span></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Blog ============ -->
+    <section class="section">
+      <div class="wrap">
+        <div class="prod-head reveal">
+          <div class="section-head" style="margin-bottom:0">
+            <span class="eyebrow"><svg class="pawdot" viewBox="0 0 48 48" aria-hidden="true"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>Blog Köşesi</span>
+            <h2 class="display">Mutlu patiler için ipuçları.</h2>
+          </div>
+          <a class="btn btn--ghost" href="https://delicepets.com.tr/blogs/haberler">Tüm yazılar</a>
+        </div>
+        <div class="blog-grid">
+          <a class="bcard reveal" href="https://delicepets.com.tr/blogs/haberler/mutlu-patiler-mutlu-yarinlar">
+            <div class="bcard__media"><div><svg viewBox="0 0 48 48" fill="currentColor"><g><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg></div></div>
+            <div class="bcard__body">
+              <span class="bcard__date">09 Haziran 2026</span>
+              <h3>Mutlu Patiler, Mutlu Yarınlar</h3>
+              <span class="bcard__link">Devamını oku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </div>
+          </a>
+          <a class="bcard reveal" href="https://delicepets.com.tr/blogs/haberler">
+            <div class="bcard__media"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M14 20c0-4 4-7 10-7s10 3 10 7" stroke-linecap="round"/><circle cx="18" cy="28" r="2.5"/><circle cx="30" cy="28" r="2.5"/></svg></div></div>
+            <div class="bcard__body">
+              <span class="bcard__date">Beslenme</span>
+              <h3>Kedinize doğru mamayı seçmenin yolları</h3>
+              <span class="bcard__link">Devamını oku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </div>
+          </a>
+          <a class="bcard reveal" href="https://delicepets.com.tr/blogs/haberler">
+            <div class="bcard__media"><div><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="24" cy="24" r="11"/><path d="M24 18v6l4 3" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+            <div class="bcard__body">
+              <span class="bcard__date">Bakım</span>
+              <h3>Köpeğinizin tüy bakımı için 5 altın kural</h3>
+              <span class="bcard__link">Devamını oku <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Newsletter ============ -->
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="news reveal">
+          <span class="eyebrow"><svg class="pawdot" viewBox="0 0 48 48" aria-hidden="true"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>Delice Pets Ailesine Katılın</span>
+          <h2 class="display">Fırsatları ilk siz öğrenin.</h2>
+          <p>Yeni ürünler, özel kampanyalar ve patili dostlarınız için faydalı önerilerden ilk siz haberdar olun. E-posta adresinizi bırakın, fırsatları kaçırmayın.</p>
+          <span class="news__coupon">🎁 İlk üyeliğe özel <b>DLC10</b> ile %10 indirim</span>
+          <form class="news__form" id="newsForm" novalidate>
+            <input type="email" id="newsEmail" placeholder="E-posta adresiniz" aria-label="E-posta adresiniz" required />
+            <button class="btn btn--dark" type="submit">Abone ol</button>
+          </form>
+          <p class="news__note" id="newsNote" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer__top">
+        <div>
+          <a class="brand" href="#">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg>
+            </span>
+            Delice<b>Pets</b>
+          </a>
+          <p class="footer__about">Patili dostlarınız için kaliteli, güvenilir ve sevgi dolu ürünler sunuyoruz. Mutlu patiler, mutlu yuvalar.</p>
+          <div class="footer__social">
+            <a href="https://www.facebook.com/delicealdim" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V12H8v3h2.5v6h3v-6H16l.5-3h-3V9.8c0-.5.3-.8.9-.8z"/></svg></a>
+            <a href="https://www.instagram.com/delicealdimpets/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer__col">
+          <h4>Bilgiler</h4>
+          <a href="https://delicepets.com.tr/pages/contact">Hakkımızda</a>
+          <a href="https://delicepets.com.tr/policies/shipping-policy">Kargo ve Teslimat</a>
+          <a href="https://delicepets.com.tr/policies/refund-policy">İade ve Değişim</a>
+          <a href="https://delicepets.com.tr/pages/contact">Sıkça Sorulan Sorular</a>
+          <a href="https://delicepets.com.tr/policies/privacy-policy">Gizlilik Politikası</a>
+          <a href="https://delicepets.com.tr/policies/terms-of-service">Kullanım Şartları</a>
+        </div>
+
+        <div class="footer__col">
+          <h4>Kategoriler</h4>
+          <a href="https://delicepets.com.tr/collections/kedi">Kedi Ürünleri</a>
+          <a href="https://delicepets.com.tr/collections/kopek">Köpek Ürünleri</a>
+          <a href="https://delicepets.com.tr/collections/mama-ve-beslenme">Mama &amp; Beslenme</a>
+          <a href="https://delicepets.com.tr/collections/oyuncaklar">Oyuncaklar</a>
+          <a href="https://delicepets.com.tr/collections/tuvalet-ve-bakim">Tuvalet &amp; Bakım</a>
+        </div>
+
+        <div>
+          <h4>İletişim</h4>
+          <ul class="footer__contact">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.5 7-11a7 7 0 10-14 0c0 5.5 7 11 7 11z" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.5"/></svg><span>Kozyatağı Mah. Gülbahar Sok. AR Plaza C Blok No:13/3, Kadıköy / İstanbul</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-3 2c1 2 3 4 5 5l2-3 5 2v4c0 1-1 2-2 2C10 21 3 14 3 6c0-1 1-2 2-2z" stroke-linejoin="round"/></svg><a href="tel:05300943524">0 (530) 094 35 24</a></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6" stroke-linecap="round" stroke-linejoin="round"/></svg><a href="mailto:iletisim@delicepets.com.tr">iletisim@delicepets.com.tr</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year">2026</span> <a href="#">Delice Pets</a>. Tüm hakları saklıdır.</span>
+        <span>Patili dostlarınızın mutluluğu bizim önceliğimiz. <svg class="pawdot" style="color:var(--amber);margin-left:.15em" viewBox="0 0 48 48" aria-hidden="true"><g fill="currentColor"><path d="M24 27c-5 0-9 3.4-9 7.6 0 3.2 3.2 5 9 5s9-1.8 9-5C33 30.4 29 27 24 27z"/><ellipse cx="13.5" cy="21" rx="3.4" ry="4.4"/><ellipse cx="24" cy="16.5" rx="3.7" ry="4.8"/><ellipse cx="34.5" cy="21" rx="3.4" ry="4.4"/></g></svg></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span id="toastText">Ürün sepete eklendi</span>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
